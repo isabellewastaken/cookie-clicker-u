@@ -52,5 +52,5 @@ wuhbtool build/CookieClickerWiiU.rpx CookieClickerWiiU.wuhb \
 ## Credits & Licensing
 * **Original Game & Art:** [Cookie Clicker](https://dashnet.org) by **Orteil** & **Opti** (DashNet). Original Cookie Clicker sprites and game design remain the property of Orteil / DashNet.
 * **Font:** *Kavoon* by Viktoriya Grabowska (SIL Open Font License).
-* **Music:** Royalty-free background music featured on *Possible History* (fill in track title & artist here).
+* **Music:** placeholder, i need to find the song name
 * **Port Code:** Licensed under the MIT License.
