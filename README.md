@@ -42,6 +42,9 @@ Requires [devkitPro](https://devkitpro.org) with `wut` and Wii U SDL2 portlibs (
 make
 wuhbtool build/CookieClickerWiiU.rpx CookieClickerWiiU.wuhb \
   --content=romfs \
+  --icon=meta/icon.png \
+  --tv-image=meta/tv.png \
+  --drc-image=meta/drc.png \
   --name="Cookie Clicker" \
   --short-name="Cookie Clicker" \
   --author="Zhen"
