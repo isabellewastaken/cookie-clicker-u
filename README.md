@@ -51,6 +51,19 @@ wuhbtool build/CookieClickerWiiU.rpx CookieClickerWiiU.wuhb \
 
 ## Credits & Licensing
 * **Original Game & Art:** [Cookie Clicker](https://dashnet.org) by **Orteil** & **Opti** (DashNet). Original Cookie Clicker sprites and game design remain the property of Orteil / DashNet.
+* **Music:** See below.
 * **Font:** *Kavoon* by Viktoriya Grabowska (SIL Open Font License).
-* **Music:** placeholder, i need to find the song name
 * **Port Code:** Licensed under the MIT License.
+
+---
+
+## Music Credit
+–––––––––––––––––––––––––––––
+Music By: Melota Records 
+Link: https://goo.gl/peHHCX
+–––––––––––––––––––––––––––––
+
+---
+
+## Did I use AI to make this?
+Unfortunately, yes. I wish I knew how to code this but there is literally like no other Cookie Clicker Wii U port around to play. One day I might come back to redo this without AI, unless that day is after its already taken over. Sorry, AI haters. I can say with full certainty that no asset has been modified by AI tools, though. Took it directly from the source. I may vibecode but I very much hate AI image and video generation. This is getting sidetracked, so I'll stop typing here.
