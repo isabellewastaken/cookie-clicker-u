@@ -3,6 +3,8 @@ A native C++/SDL2 port of **Cookie Clicker v1.0403** (Christmas 2013 build) for 
 
 Built from the ground up with `devkitPro` (`wut` + `SDL2`) to run at a locked 60 FPS with full GamePad touchscreen support, analog stick cursor navigation, and Wii Remote IR pointer controls.
 
+if you wanna do a pull req or smth please do
+
 ---
 
 ## Features
